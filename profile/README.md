@@ -3,7 +3,7 @@
 
   # OMEN Space
 
-  **Open-source hardware control center for HP OMEN, Victus & Transcend devices.**
+  **Open-source hardware control center and Linux kernel drivers for HP OMEN, Victus & Transcend devices.**
 
   <p>
     <a href="https://omenspace.github.io">Website</a> ·
@@ -19,7 +19,9 @@
 
 | Repository | Platform | Status | Summary |
 | :--- | :--- | :--- | :--- |
-| **[omenspace/omen-space](https://github.com/omenspace/omen-space)** | Linux | Active (`v2.8.1`) | Native Rust daemon (`omen-space-daemon`), GTK4 + Libadwaita GUI, CLI, Quick HUD overlay, and DKMS kernel drivers (`hp-wmi` & `hp-omen-extra`). |
+| **[omenspace/omen-space](https://github.com/omenspace/omen-space)** | Linux | Active (`v2.8.2`) | Native Rust daemon (`omen-space-daemon`), GTK4 + Libadwaita GUI, CLI, Quick HUD overlay, Security & Privacy suite, and DKMS kernel drivers. |
+| **[omenspace/hp-wmi-extended](https://github.com/omenspace/hp-wmi-extended)** | Linux | Active (`v2.8.2`) | Standalone extended `hp-wmi` DKMS kernel driver exposing manual fan control, `platform_profile`, GPU MUX, Dynamic Boost, and battery charge limits. |
+| **[omenspace/hp-rgb-lighting](https://github.com/omenspace/hp-rgb-lighting)** | Linux | Active (`v2.8.2`) | Standalone `led-class-multicolor` keyboard RGB, chassis lightbar, brightness sync, and Windows-key lock kernel companion driver. |
 | **[omenspace/omen-space-windows](https://github.com/omenspace/omen-space-windows)** | Windows | In Development | Lightweight hardware-level fan and RGB lighting controller without OMEN Gaming Hub bloat. |
 
 ---
